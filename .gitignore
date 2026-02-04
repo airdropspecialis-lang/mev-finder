@@ -1,0 +1,18 @@
+# Rust
+/target/
+**/target/
+
+# Environment
+.env
+
+# Keys & secrets
+*.key
+*.json
+
+# Logs
+logs/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
