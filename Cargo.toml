@@ -1,0 +1,24 @@
+[package]
+name = "mev_finder"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+dotenvy = "0.15"
+log = "0.4"
+env_logger = "0.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.36", features = ["full"] }
+tokio-util = "0.7"
+futures = "0.3"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+
+# grpc
+tonic = { version = "0.11", features = ["tls", "tls-roots"] }
+yellowstone-grpc-client = "4.2.1"
+yellowstone-grpc-proto = "4.2.1"
+
+# (optional) for pubkey string handling
+bs58 = "0.5"

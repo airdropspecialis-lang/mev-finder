@@ -1,18 +1,6 @@
-# Rust
-/target/
-**/target/
-
-# Environment
 .env
-
-# Keys & secrets
-*.key
-*.json
-
-# Logs
-logs/
+target/
 *.log
+client-ubuntu-22.04
+Cargo.lock
 
-# OS / Editor
-.DS_Store
-Thumbs.db
